@@ -58,7 +58,7 @@
       </td>
       <td width="35%" align="center" valign="middle">
         <!-- Ganti link gambar sesuai aset kamu -->
-        <img src="./assets/web.gif" width="130" />
+        <img src="./assets/heart.gif" width="130" />
       </td>
     </tr>
     <tr>
@@ -69,7 +69,7 @@
       </td>
       <td width="35%" align="center" valign="middle">
         <!-- Ganti link gambar sesuai aset kamu -->
-        <img src="./assets/ai.gif" width="130" />
+        <img src="./assets/heart.gif" width="130" />
       </td>
     </tr>
     <tr>
@@ -80,7 +80,7 @@
       </td>
       <td width="35%" align="center" valign="middle">
         <!-- Ganti link gambar sesuai aset kamu -->
-        <img src="./assets/server.gif" width="130" />
+        <img src="./assets/heart.gif" width="130" />
       </td>
     </tr>
   </table>
