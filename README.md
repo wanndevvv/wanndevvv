@@ -12,25 +12,18 @@
 
   <br>
 
-  <!-- Pengganti "About Me" yang lebih unik -->
+  <!-- Judul -->
   <h2><code>&gt;_ whoami</code></h2>
 
-  <br>
-
-  <!-- Bagian Gambar & Teks Berdampingan dengan Jarak Tepi -->
-  <table width="85%" border="0" cellspacing="0" cellpadding="15">
-    <tr>
-      <!-- Kolom Gambar (dibuat agak besar) -->
-      <td width="40%" align="center" valign="middle">
-        <img src="./assets/claude.gif" width="100%" />
-      </td>
-      <!-- Kolom Teks (rata kanan-kiri / justify) -->
-      <td width="60%" align="justify" valign="middle">
-        <p align="justify">
-          I love creating small digital worlds and practical tools through code. Every repository here is a step in my learning journey. Let's connect and share ideas!
-        </p>
-      </td>
-    </tr>
-  </table>
-
 </div>
+
+<br>
+
+<!-- Bagian Gambar & Teks Tanpa Garis -->
+<p align="justify">
+  <img align="left" src="./assets/claude.gif" width="160" style="margin-right: 20px;" />
+  I love creating small digital worlds and practical tools through code. Every repository here is a step in my learning journey. Let's connect and share ideas!
+</p>
+
+<!-- Pemisah agar elemen di bawahnya tidak ikut berantakan ke samping -->
+<br clear="left" />
