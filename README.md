@@ -8,6 +8,22 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=40&pause=1000&color=3253FC&width=900&height=100&center=true&vCenter=true&lines=Welcome+To+My+Github+Everyone!;Let's+Connected+Guys+%F0%9F%99%8C%EF%B8%8F" alt="Typing SVG" />
   </a>
 
+  <p>
+    <a href="#-whoami"><code>[ whoami ]</code></a> &middot;
+    <a href="#-active_quests"><code>[ active_quests ]</code></a> &middot;
+    <a href="#-arsenal__tools"><code>[ arsenal ]</code></a> &middot;
+    <a href="#-system_stats"><code>[ stats ]</code></a> &middot;
+    <a href="#-activity_grid"><code>[ activity ]</code></a>
+  </p>
+
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=wanndevvv&label=Profile%20Views&color=3253FC&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/wanndevvv?label=Followers&style=flat-square&color=111111&logo=github" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/stars/wanndevvv?label=Stars&style=flat-square&color=3253FC&logo=starship" alt="GitHub Stars" />
+  </p>
+
+  <br>
+
   <h2><code>&gt;_ whoami</code></h2>
 
   <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
@@ -37,7 +53,7 @@
 
   <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
 
-<br><br>
+  <br><br>
 
   <h2><code>// active_quests</code></h2>
 
@@ -77,6 +93,8 @@
   </table>
 
   <p><code>- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</code></p>
+
+  <br>
 
   <h2><code>// arsenal_&amp;_tools</code></h2>
 
@@ -119,8 +137,7 @@
     </tr>
   </table>
 
-<br><br>
-
+  <br><br>
 
   <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
 
@@ -143,7 +160,24 @@
 
   <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
 
-<br><br>
+  <br><br>
+
+  <h2><code>// system_stats</code></h2>
+
+  <br>
+
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=wanndevvv&show_icons=true&bg_color=0d1117&title_color=3253FC&text_color=c9d1d9&icon_color=3253FC&border_color=3253FC&border_radius=8" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=wanndevvv&layout=compact&bg_color=0d1117&title_color=3253FC&text_color=c9d1d9&border_color=3253FC&border_radius=8" alt="Top Languages" />
+
+  <br><br>
+
+  <img height="180" src="https://streak-stats.demolab.com/?user=wanndevvv&background=0d1117&border=3253FC&stroke=3253FC&ring=3253FC&fire=3253FC&currStreakNum=ffffff&currStreakLabel=3253FC&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border_radius=8" alt="GitHub Streak" />
+
+  <br><br>
+
+  <img src="https://github-profile-trophy-nu.vercel.app/?username=wanndevvv&theme=tokyonight&row=1&column=7&no-bg=true&no-frame=true&margin-w=10" alt="GitHub Trophies" />
+
+  <br><br>
 
   <h2><code>// activity_grid</code></h2>
 
@@ -151,7 +185,28 @@
 
   <img src="https://ghchart.rshah.org/3253FC/wanndevvv" width="100%" alt="wanndevvv's Github chart" />
 
-<br><br>
+  <br><br>
+
+  <h2><code>// connect</code></h2>
+
+  <br>
+
+  <p>
+    <a href="https://github.com/wanndevvv" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://www.linkedin.com/in/username-kamu" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://www.instagram.com/username-kamu" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+    <a href="mailto:email-kamu@gmail.com">
+      <img src="https://img.shields.io/badge/Email-3253FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
+
+  <br><br>
 
   <img src="./assets/night-room.gif" width="100%" />
 
