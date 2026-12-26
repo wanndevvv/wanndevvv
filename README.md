@@ -168,15 +168,15 @@
 
   <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=wanndevvv&show_icons=true&bg_color=0d1117&title_color=3253FC&text_color=c9d1d9&icon_color=3253FC&border_color=3253FC&border_radius=8" alt="GitHub Stats" />
   
-  <br>
+  <br><br>
   
   <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=wanndevvv&layout=compact&bg_color=0d1117&title_color=3253FC&text_color=c9d1d9&border_color=3253FC&border_radius=8" alt="Top Languages" />
 
-<br>
+<br><br>
 
   <img height="180" src="https://streak-stats.demolab.com/?user=wanndevvv&background=0d1117&border=3253FC&stroke=3253FC&ring=3253FC&fire=3253FC&currStreakNum=ffffff&currStreakLabel=3253FC&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border_radius=8" alt="GitHub Streak" />
 
-<br>
+<br><br>
 
   <img src="https://github-profile-trophy-nu.vercel.app/?username=wanndevvv&theme=tokyonight&row=1&column=7&no-bg=true&no-frame=true&margin-w=10" alt="GitHub Trophies" />
 
