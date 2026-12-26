@@ -126,13 +126,13 @@
   <br>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME_GITHUB_KAMU/USERNAME_GITHUB_KAMU/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME_GITHUB_KAMU/USERNAME_GITHUB_KAMU/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/USERNAME_GITHUB_KAMU/USERNAME_GITHUB_KAMU/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 
 <br><br>
 
-  <img src="./assets/footer.gif" width="100%" />
+  <img src="./assets/night-room.gif.gif" width="100%" />
 
 </div>
