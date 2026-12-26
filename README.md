@@ -167,6 +167,9 @@
   <br>
 
   <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=wanndevvv&show_icons=true&bg_color=0d1117&title_color=3253FC&text_color=c9d1d9&icon_color=3253FC&border_color=3253FC&border_radius=8" alt="GitHub Stats" />
+  
+  <br><br>
+  
   <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=wanndevvv&layout=compact&bg_color=0d1117&title_color=3253FC&text_color=c9d1d9&border_color=3253FC&border_radius=8" alt="Top Languages" />
 
 <br><br>
