@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/rain.gif" width="100%" />
+  <img src="./assets/rain.gif" width="100%" height="50%" />
 
   <br>
 
