@@ -51,7 +51,7 @@
         while focusing on performance and user experience.
       </td>
       <td width="35%" align="center" valign="middle">
-        <img src="./assets/heart.gif" width="130" />
+        <img src="./assets/web.gif" width="130" />
       </td>
     </tr>
     <tr>
@@ -61,7 +61,7 @@
         to build more efficient and creative digital solutions.
       </td>
       <td width="35%" align="center" valign="middle">
-        <img src="./assets/heart.gif" width="130" />
+        <img src="./assets/ai.gif" width="130" />
       </td>
     </tr>
     <tr>
@@ -71,7 +71,7 @@
         work behind the scenes to keep apps running smoothly.
       </td>
       <td width="35%" align="center" valign="middle">
-        <img src="./assets/heart.gif" width="130" />
+        <img src="./assets/server.gif" width="130" />
       </td>
     </tr>
   </table>
@@ -122,6 +122,27 @@
 <br><br>
 
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" width="85%" />
+
+  <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
+
+  <table width="85%">
+    <tr>
+      <td width="20%" align="center" valign="middle">
+        <img src="./assets/devwan-iddle.gif" width="95" />
+      </td>
+      <td width="60%" align="center" valign="middle">
+        <p>
+          <i><b>"Stay curious, keep building, and turn ideas into code."</b></i>
+        </p>
+        <p><code>&gt;_ devwan.log</code></p>
+      </td>
+      <td width="20%" align="center" valign="middle">
+        <img src="./assets/heart.gif" width="70" />
+      </td>
+    </tr>
+  </table>
+
+  <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
 
 <br><br>
 
