@@ -22,7 +22,7 @@
 <!-- Bagian Gambar & Teks Tanpa Garis -->
 <p align="justify">
   <img align="left" src="./assets/claude.gif" width="200" style="margin-right: 20px;" />
-  <p width="200" style="font-weight: 28px;">I love creating small digital worlds and practical tools through code. Every repository here is a step in my learning journey. Let's connect and share ideas!</p>
+  <p width="50" style="font-weight: 28px;">I love creating small digital worlds and practical tools through code. Every repository here is a step in my learning journey. Let's connect and share ideas!</p>
 </p>
 
 <!-- Pemisah agar elemen di bawahnya tidak ikut berantakan ke samping -->
