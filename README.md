@@ -133,6 +133,6 @@
 
 <br><br>
 
-  <img src="./assets/night-room.gif.gif" width="100%" />
+  <img src="./assets/night-room.gif" width="100%" />
 
 </div>
