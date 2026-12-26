@@ -12,18 +12,77 @@
 
   <br>
 
-  <!-- Judul -->
+  <!-- Judul About Me -->
   <h2><code>&gt;_ whoami</code></h2>
 
 </div>
 
 <br>
 
-<!-- Bagian Gambar & Teks Tanpa Garis -->
-<p align="justify">
-  <img align="left" src="./assets/claude.gif" width="200" style="margin-right: 20px;" />
-  <p width="50" style="font-weight: 28px;">I love creating small digital worlds and practical tools through code. Every repository here is a step in my learning journey. Let's connect and share ideas!</p>
-</p>
+<!-- Bagian Gambar & Teks Kotak (Seimbang & Bold) -->
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <img src="./assets/claude.gif" width="180" />
+      </td>
+      <td align="left" valign="middle">
+        <p>
+          <b>
+            I love creating small digital worlds and practical <br>
+            tools through code. Every repository here is a step <br>
+            in my learning journey. Let's connect and share ideas!
+          </b>
+        </p>
+      </td>
+    </tr>
+  </table>
+</div>
 
-<!-- Pemisah agar elemen di bawahnya tidak ikut berantakan ke samping -->
-<br clear="left" />
+<br><br>
+
+<div align="center">
+
+  <!-- Judul Unik Pengganti "My Focus" -->
+  <h2><code>// active_quests</code></h2>
+
+  <br>
+
+  <!-- Tabel Fokus: Kiri Tulisan, Kanan Gambar -->
+  <table width="85%">
+    <tr>
+      <td width="65%" align="left" valign="middle">
+        <b>Web Development</b><br>
+        Building responsive, clean, and interactive web interfaces <br>
+        while focusing on performance and user experience.
+      </td>
+      <td width="35%" align="center" valign="middle">
+        <!-- Ganti link gambar sesuai aset kamu -->
+        <img src="./assets/web.gif" width="130" />
+      </td>
+    </tr>
+    <tr>
+      <td width="65%" align="left" valign="middle">
+        <b>Artificial Intelligence</b><br>
+        Exploring AI tools, automation, and smart integrations <br>
+        to build more efficient and creative digital solutions.
+      </td>
+      <td width="35%" align="center" valign="middle">
+        <!-- Ganti link gambar sesuai aset kamu -->
+        <img src="./assets/ai.gif" width="130" />
+      </td>
+    </tr>
+    <tr>
+      <td width="65%" align="left" valign="middle">
+        <b>Server &amp; Infrastructure</b><br>
+        Currently learning how servers, hosting, and deployment <br>
+        work behind the scenes to keep apps running smoothly.
+      </td>
+      <td width="35%" align="center" valign="middle">
+        <!-- Ganti link gambar sesuai aset kamu -->
+        <img src="./assets/server.gif" width="130" />
+      </td>
+    </tr>
+  </table>
+
+</div>
