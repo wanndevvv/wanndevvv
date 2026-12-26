@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Header Ahmad Dzakwan Mubaroq" width="100%" />
+  <img src="./assets/rain.gif" width="100%" />
 </div>
