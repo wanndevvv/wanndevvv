@@ -1,5 +1,3 @@
-# Halo, Saya Ahmad Dzakwan Mubaroq 👋
-
-Web developer yang berfokus pada pengembangan aplikasi web yang efisien dan skalabel.
-
----
+<div align="center">
+  <img src="./header.svg" alt="Header Ahmad Dzakwan Mubaroq" width="100%" />
+</div>
