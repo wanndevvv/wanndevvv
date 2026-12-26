@@ -121,6 +121,10 @@
 
 <br><br>
 
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" width="85%" />
+
+<br><br>
+
   <h2><code>// activity_grid</code></h2>
 
   <br>
