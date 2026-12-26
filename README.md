@@ -53,7 +53,7 @@
 
   <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
 
-  <br><br>
+<br><br>
 
   <h2><code>// active_quests</code></h2>
 
@@ -137,7 +137,7 @@
     </tr>
   </table>
 
-  <br><br>
+<br><br>
 
   <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
 
@@ -160,7 +160,7 @@
 
   <p><code>+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - +</code></p>
 
-  <br><br>
+<br><br>
 
   <h2><code>// system_stats</code></h2>
 
@@ -169,15 +169,15 @@
   <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=wanndevvv&show_icons=true&bg_color=0d1117&title_color=3253FC&text_color=c9d1d9&icon_color=3253FC&border_color=3253FC&border_radius=8" alt="GitHub Stats" />
   <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=wanndevvv&layout=compact&bg_color=0d1117&title_color=3253FC&text_color=c9d1d9&border_color=3253FC&border_radius=8" alt="Top Languages" />
 
-  <br><br>
+<br><br>
 
   <img height="180" src="https://streak-stats.demolab.com/?user=wanndevvv&background=0d1117&border=3253FC&stroke=3253FC&ring=3253FC&fire=3253FC&currStreakNum=ffffff&currStreakLabel=3253FC&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border_radius=8" alt="GitHub Streak" />
 
-  <br><br>
+<br><br>
 
   <img src="https://github-profile-trophy-nu.vercel.app/?username=wanndevvv&theme=tokyonight&row=1&column=7&no-bg=true&no-frame=true&margin-w=10" alt="GitHub Trophies" />
 
-  <br><br>
+<br><br>
 
   <h2><code>// activity_grid</code></h2>
 
@@ -185,7 +185,7 @@
 
   <img src="https://ghchart.rshah.org/3253FC/wanndevvv" width="100%" alt="wanndevvv's Github chart" />
 
-  <br><br>
+<br><br>
 
   <h2><code>// connect</code></h2>
 
@@ -201,12 +201,13 @@
     <a href="https://www.instagram.com/devwannn_" target="_blank">
       <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-    <a href="mailto:ahmaddzakwanmubaroq@gmail.com">
-      <img src="https://img.shields.io/badge/Email-3253FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ahmaddzakwanmubaroq@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Email-3253FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
   </p>
 
-  <br><br>
+<br><br>
 
   <img src="./assets/night-room.gif" width="100%" />
 
