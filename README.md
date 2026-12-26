@@ -195,13 +195,13 @@
     <a href="https://github.com/wanndevvv" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    <a href="https://www.linkedin.com/in/username-kamu" target="_blank">
+    <a href="https://www.linkedin.com/in/ahmaddzakwanmubaroq" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://www.instagram.com/username-kamu" target="_blank">
+    <a href="https://www.instagram.com/devwannn_" target="_blank">
       <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-    <a href="mailto:email-kamu@gmail.com">
+    <a href="mailto:ahmaddzakwanmubaroq@gmail.com">
       <img src="https://img.shields.io/badge/Email-3253FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
