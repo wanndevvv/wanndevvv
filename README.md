@@ -186,11 +186,12 @@
 
   <br>
 
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/github-contribution-grid-snake.svg" width="100%">
+  <<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/galaga-contribution-graph.svg">
+  <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/wanndevvv/wanndevvv/output/galaga-contribution-graph.svg" width="100%">
 </picture>
+
 
 
 <br><br>
